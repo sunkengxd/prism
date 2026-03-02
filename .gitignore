@@ -1,0 +1,8 @@
+/target
+*.db
+*.db-journal
+.env
+/uploads/wallpapers/*
+/uploads/avatars/*
+!uploads/wallpapers/.gitkeep
+!uploads/avatars/.gitkeep
